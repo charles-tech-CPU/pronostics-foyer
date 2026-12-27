@@ -1,5 +1,6 @@
 <template>
   <nav class="topbar">
+    <a :href="PORTAL_URL" class="portal-link" title="Retour au portail du foyer">← Portail</a>
     <span class="brand">🎯 Pronostics</span>
     <template v-if="profile">
       <router-link to="/" class="nav-link" exact-active-class="active">À pronostiquer</router-link>
@@ -17,5 +18,6 @@
 
 <script setup>
 import PlayerPicker from './components/PlayerPicker.vue'
+import { PORTAL_URL } from './portal'
 import { profile } from './profile'
 </script>
